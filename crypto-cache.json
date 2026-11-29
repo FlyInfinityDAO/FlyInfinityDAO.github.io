@@ -1,70 +1,70 @@
 {
-  "lastUpdated": "2026-11-28T23:05:00.376Z",
+  "lastUpdated": "2026-11-29T04:29:17.287Z",
   "source": "CoinGecko API + Backup Fallback",
   "currentPrices": {
     "bitcoin": {
-      "price": 59396,
-      "change24h": -0.6994098128917966,
+      "price": 59260,
+      "change24h": -1.1921380320670392,
       "source": "api"
     },
     "ethereum": {
-      "price": 1647.09,
-      "change24h": -0.6878038112648377,
+      "price": 1641.82,
+      "change24h": -1.3328676498035592,
       "source": "api"
     },
     "binancecoin": {
-      "price": 551.89,
-      "change24h": -0.20655906606121638,
+      "price": 550.11,
+      "change24h": -0.8814659305829274,
       "source": "api"
     },
     "ripple": {
-      "price": 0.939582,
-      "change24h": -0.6596968669990576,
+      "price": 0.933001,
+      "change24h": -1.7761924810706833,
       "source": "api"
     },
     "solana": {
-      "price": 70.56,
-      "change24h": -1.4260804568513097,
+      "price": 70.23,
+      "change24h": -1.9561681267326863,
       "source": "api"
     },
     "cardano": {
-      "price": 0.145554,
-      "change24h": -1.664812480673913,
+      "price": 0.144091,
+      "change24h": -2.6176104921599044,
       "source": "api"
     },
     "dogecoin": {
-      "price": 0.056793,
-      "change24h": -1.3180757420150389,
+      "price": 0.056227,
+      "change24h": -2.478088247908958,
       "source": "api"
     },
     "tron": {
-      "price": 0.299352,
-      "change24h": -0.4958998033936775,
+      "price": 0.299069,
+      "change24h": -0.48352333512979506,
       "source": "api"
     },
     "zcash": {
-      "price": 717.37,
-      "change24h": -1.8231965106824515,
+      "price": 721.69,
+      "change24h": -3.616475285218384,
       "source": "api"
     },
     "stellar": {
-      "price": 0.123594,
-      "change24h": -1.9593690643531547,
+      "price": 0.122508,
+      "change24h": -2.7921349677973875,
       "source": "api"
     },
     "pancakeswap": {
       "price": 1.54,
-      "change24h": -0.7521067792208007,
+      "change24h": -1.5005338988633643,
       "source": "api"
     },
     "toncoin": {
-      "price": 0.961441,
-      "change24h": -2.5655072906296974,
+      "price": 0.94816,
+      "change24h": -3.4862711776976933,
       "source": "api"
     },
     "shibainu": {
-      "price": 0.00000356,
-      "change24h": -3.3258035198914833,
+      "price": 0.00000354,
+      "change24h": -3.5294518807010142,
       "source": "api"
     },
     "trump": {
