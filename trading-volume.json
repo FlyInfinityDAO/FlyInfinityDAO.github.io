@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-12-02T09:50:13.418Z",
-  "totalVolume": 56195.92,
-  "dailyVolume": 160.56,
+  "lastUpdated": "2026-12-03T14:12:33.212Z",
+  "totalVolume": 56729.67,
+  "dailyVolume": 161.62,
   "scanInfo": {
     "method": "AUTOMATIC_DELTA_FORMULA_ONLY_INCREASE",
-    "daysSinceStart": 350,
-    "totalOwners": 81569,
-    "newOwners": 672,
-    "reserve": 61470.82,
-    "deltaNewOwners": 1,
-    "deltaReserve": 106.4,
-    "deltaVolume": 84.4,
-    "volumeIncrease": 84.4,
+    "daysSinceStart": 351,
+    "totalOwners": 81573,
+    "newOwners": 676,
+    "reserve": 62092.57,
+    "deltaNewOwners": 4,
+    "deltaReserve": 621.75,
+    "deltaVolume": 533.75,
+    "volumeIncrease": 533.75,
     "perOwnerIncoming": 22
   },
   "transactions": {
     "totalBuys": 0,
-    "totalSells": 84.4,
+    "totalSells": 533.75,
     "buyCount": 0,
     "sellCount": 0
   }
